@@ -1,0 +1,52 @@
+<html lang="ar" dir="rtl">
+<head>
+<title>نظام إدارة النتائج</title>
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<h1>نظام إدارة النتائج</h1>
+<p>اكتب بيانات الطالب هنا</p>
+
+<div class="card">
+    اسم الطالب: <br>
+    <input type="text" id="name"> <br><br>
+
+    1- برمجة الحاسب وتصميم البرامج: <br>
+    <input type="number" id="g1"> <br><br>
+
+    2- مبادئ المالية العامة: <br>
+    <input type="number" id="g2"> <br><br>
+
+    3- تطبيقات برمجة الحاسب والانترنت: <br>
+    <input type="number" id="g3"> <br><br>
+
+    4- الأساليب الكمية واتخاذ القرار: <br>
+    <input type="number" id="g4"> <br><br>
+
+    الحضور: <br>
+    <input type="number" id="att"> <br><br>
+
+    <button onclick="addStudent()">اضافة طالب</button>
+    <button onclick="mercy()">لجنة الرأفة</button>
+
+    <p id="error"></p>
+</div>
+
+<br>
+
+<div class="card wide">
+    <h3>قائمة الطلاب</h3>
+    <div id="list"></div>
+</div>
+
+<br>
+
+<div class="card wide">
+    <h3>تقرير الرأفة</h3>
+    <div id="report"></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
